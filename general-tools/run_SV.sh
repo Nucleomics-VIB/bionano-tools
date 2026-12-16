@@ -199,7 +199,7 @@ else
 fi
 
 # add cxml if file provided and exists
-if [ -z "$cxmlpath+x}" ]; then
+if [ -n "${cxmlpath+x}" ]; then
 	if [ ! -f "${cxmlpath}" ]; then
     	echo "# ${cxmlpath} file not found!";
     	exit 1
@@ -212,7 +212,7 @@ fi
 
 # add sv conf if file provided and exists
 zero=0
-if [ -z "$svconf+x}" ]; then
+if [ -n "${svconf+x}" ]; then
 	if [[ $svconf -ge 0 && $svconf -le 2 ]] ; then
     	sv_conf="${svconf}"
 	else
